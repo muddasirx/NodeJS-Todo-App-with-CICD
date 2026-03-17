@@ -1,0 +1,6 @@
+
+services:
+  web:
+    image: muddasirx/node-todo:latest
+    ports:
+      - "8000:8000"
